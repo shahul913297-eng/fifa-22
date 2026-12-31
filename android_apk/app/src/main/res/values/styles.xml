@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FifaPad" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#10B981</item>
+        <item name="colorPrimaryVariant">#059669</item>
+        <item name="colorOnPrimary">#07111F</item>
+        <item name="android:windowBackground">#07111F</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
